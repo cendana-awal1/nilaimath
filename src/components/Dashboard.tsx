@@ -1,6 +1,6 @@
-import React, { useState } from 'react'
+import  { useState } from 'react'
 import { supabase } from '../supabaseConfig'
-import { LogOut, Home, Users, FileText, Menu, X } from 'lucide-react'
+import { LogOut, Users, FileText, Menu, X } from 'lucide-react'
 import DataSiswa from './DataSiswa'
 import InputNilai from './InputNilai'
 import './Dashboard.css'
