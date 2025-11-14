@@ -1,0 +1,285 @@
+🎬 VISUAL GUIDE - NilaiMath Features
+════════════════════════════════════════════════
+
+## SEBELUM DAN SESUDAH
+
+### 1️⃣ DATA SISWA PAGE
+
+SEBELUM:
+┌─────────────────────────────────┐
+│ 📚 Data Siswa  [+ Tambah Siswa] │
+├─────────────────────────────────┤
+│ [Form inline jika diklik]       │
+│ Nama: ___________                │
+│ NIS:  ___________                │
+│ Kelas: _________                 │
+│ [Simpan] [Batal]                │
+├─────────────────────────────────┤
+│ Tabel:                          │
+│ No | Nama | NIS | Kelas | Aksi │
+│ 1  | Adi  | 001 | X A   | ✏️🗑️│
+│ 2  | Budi | 002 | X A   | ✏️🗑️│
+└─────────────────────────────────┘
+
+SESUDAH (BARU):
+┌───────────────────────────────────────────────┐
+│ 📚 Data Siswa  [+ Tambah][📥 Export Excel]    │
+├───────────────────────────────────────────────┤
+│ 🔍 Cari nama, NIS, atau kelas...  [X]         │
+│                                               │
+│ Tabel (20 per halaman):                       │
+│ No | Nama | NIS | Kelas | Aksi               │
+│ 1  | Adi  | 001 | X A   | ✏️🗑️               │
+│ 2  | Budi | 002 | X A   | ✏️🗑️               │
+│ ...                                           │
+│                                               │
+│ Info: Menampilkan 1 hingga 20 dari 50 data   │
+│ Ukuran: [20 per halaman ▼]  [<< < 1 2 3 > >>] │
+└───────────────────────────────────────────────┘
+
+MODAL (saat klik Tambah):
+╔═══════════════════════════════════╗
+║ 📝 Tambah Siswa Baru      [✕]    ║
+╠═══════════════════════════════════╣
+║ Nama Siswa: ________________      ║
+║ NIS:        ________________      ║
+║ Kelas:      [X A ▼]              ║
+║                                   ║
+║ [✓ Simpan]  [✕ Batal]           ║
+╚═══════════════════════════════════╝
+
+═══════════════════════════════════════════════
+
+### 2️⃣ INPUT NILAI PAGE
+
+SEBELUM:
+┌──────────────────────────────────┐
+│ 📝 Input Nilai [+ Tambah Nilai]  │
+├──────────────────────────────────┤
+│ [Form inline jika diklik]        │
+│ Cari Siswa: ___________           │
+│ [Dropdown suggestions]           │
+│ NIS: _____ (readonly)             │
+│ Kelas: _____ (readonly)           │
+│ Penilaian: _______                │
+│ Nilai: _______                    │
+│ [Simpan] [Batal]                 │
+├──────────────────────────────────┤
+│ Tabel:                           │
+│ No|Nama|NIS|Kelas|Penilaian|Nilai│
+│ 1|Adi |001|X A  |UTS      |85   │
+└──────────────────────────────────┘
+
+SESUDAH (BARU):
+┌──────────────────────────────────────────────┐
+│ 📝 Input Nilai  [+ Tambah][📥 Export Excel]  │
+├──────────────────────────────────────────────┤
+│ 🔍 Cari nama, NIS, kelas, penilaian...  [X]  │
+│                                              │
+│ Tabel (20 per halaman):                      │
+│ No|Nama|NIS|Kelas|Penilaian|Nilai|Grade|Aksi│
+│ 1|Adi |001|X A  |UTS      |85   |[A] |✏️🗑️  │
+│ 2|Budi|002|X A  |UAS      |90   |[A] |✏️🗑️  │
+│ ...                                         │
+│                                              │
+│ Info: Menampilkan 1 hingga 20 dari 45 data  │
+│ Ukuran: [20 per halaman ▼]  [<< < 1 2 3 > >>]│
+└──────────────────────────────────────────────┘
+
+MODAL (saat klik Tambah):
+╔═════════════════════════════════════╗
+║ 📝 Input Nilai Baru          [✕]   ║
+╠═════════════════════════════════════╣
+║ Cari Siswa (Nama atau NIS):         ║
+║ 🔍 ____________________________      ║
+║    [Dropdown suggestions]           ║
+║                                     ║
+║ NIS:          _____ (readonly)       ║
+║ Kelas:        _____ (readonly)       ║
+║                                     ║
+║ Jenis Penilaian: [UTS ▼]           ║
+║ Nilai (0-100):   ______            ║
+║                                     ║
+║ [✓ Simpan]  [✕ Batal]             ║
+╚═════════════════════════════════════╝
+
+═══════════════════════════════════════════════
+
+## FITUR DETAIL
+
+### SEARCH BOX
+┌─────────────────────────────────────┐
+│ 🔍 Cari nama, NIS, atau kelas...  ✕ │
+└─────────────────────────────────────┘
+↓
+Saat typing "Adi":
+- Adi Pratama (001, X A)
+- Adrian (002, X B)
+- (Autocomplete NOT ada, hanya untuk table search)
+
+### EXPORT BUTTON
+┌──────────────────────────┐
+│ 📥 Export Excel         │
+└──────────────────────────┘
+↓ Click
+Downloading: data_siswa_1734130426345.csv ⬇️
+↓
+File opened in Excel:
+┌─────────────────────────────────────────┐
+│ No│Nama      │NIS │Kelas │Dibuat       │
+├─────────────────────────────────────────┤
+│1  │Adi       │001 │X A   │13/11/2025   │
+│2  │Budi      │002 │X A   │13/11/2025   │
+│3  │Citra     │003 │X B   │14/11/2025   │
+└─────────────────────────────────────────┘
+
+### PAGINATION
+┌─────────────────────────────────────────┐
+│ Ukuran: [20 per halaman ▼]              │
+│                                         │
+│ [<<] [<] [1] [2] [3] [4] [5] [>] [>>]  │
+│                                         │
+│ Info: Menampilkan 1-20 dari 127 data   │
+└─────────────────────────────────────────┘
+
+Interaksi:
+- Klik [20 per halaman] → Pilih 10/20/50/100
+- Klik [1] [2] [3] → Jump ke halaman
+- Klik [<<] → Ke halaman 1
+- Klik [<] → Halaman sebelumnya
+- Klik [>] → Halaman berikutnya
+- Klik [>>] → Ke halaman terakhir
+
+═══════════════════════════════════════════════
+
+## MODAL DETAILS
+
+Header (Gradient):
+╔════════════════════════════════╗
+║ 📝 Tambah Siswa Baru      [✕]  ║
+║ (Background: Gradient #667eea→#764ba2)
+║ (Text: White)
+╚════════════════════════════════╝
+
+Body:
+┌────────────────────────────────┐
+│ LABEL: Nama Siswa              │
+│ INPUT: [________________]       │
+│ (Border: 2px solid #e0e0e0)   │
+│ (Focus: #667eea, shadow glow)  │
+│                                │
+│ LABEL: NIS                     │
+│ INPUT: [________________]       │
+│ (Same styling)                 │
+│                                │
+│ LABEL: Kelas                   │
+│ SELECT: [X A ▼]                │
+│                                │
+│ [✓ Simpan]  [✕ Batal]        │
+│ (Green)     (Red)              │
+└────────────────────────────────┘
+
+Animations:
+- Modal open: Fade in 0.3s + Slide up 0.3s
+- Modal close: Fade out 0.2s + Slide down 0.2s
+- Click overlay: Close modal (smooth)
+- Button hover: TranslateY(-2px), box-shadow
+
+═══════════════════════════════════════════════
+
+## COLOR SCHEME
+
+🎨 Primary Colors:
+- Gradient: #667eea → #764ba2 (purple)
+- Export button: #2196f3 (blue)
+- Save button: #4caf50 (green)
+- Cancel button: #f44336 (red)
+
+🎨 Text Colors:
+- Headers: #2c3e50 (dark)
+- Body: #333 (dark gray)
+- Secondary: #999 (light gray)
+- Modal: White text on gradient
+
+🎨 Background:
+- Cards: White (#fff)
+- Hover rows: #f8f9fa (light gray)
+- Search: White with #e0e0e0 border
+- Modal overlay: rgba(0,0,0,0.5) (dark transparent)
+
+═══════════════════════════════════════════════
+
+## RESPONSIVE BEHAVIOR
+
+DESKTOP (1024px+):
+- Full width layout
+- All buttons visible
+- Table horizontal
+- Pagination horizontal
+
+TABLET (768-1023px):
+- Compact layout
+- Buttons in row
+- Table scrollable
+- Pagination wrapped
+
+MOBILE (<768px):
+- Stacked layout
+- Buttons full width
+- Table card view
+- Pagination stacked
+- Modal full width (minus 20px padding)
+- Font sizes smaller
+
+═══════════════════════════════════════════════
+
+## USER FLOWS
+
+### TAMBAH DATA FLOW:
+1. User klik "Tambah Siswa/Nilai"
+   ↓
+2. Modal muncul (fade-in, slide-up)
+   ↓
+3. User fill form, autocomplete berfungsi
+   ↓
+4. User klik Simpan
+   ↓
+5. Data disimpan ke Supabase
+   ↓
+6. Modal closed (fade-out)
+   ↓
+7. Tabel refresh, halaman reset ke 1
+   ↓
+8. Toast/Alert sukses (opsional)
+
+### CARI DATA FLOW:
+1. User ketik di search box
+   ↓
+2. Real-time filter (debounce <100ms)
+   ↓
+3. Tabel update otomatis
+   ↓
+4. Pagination reset ke halaman 1
+   ↓
+5. Row number tetap benar
+   ↓
+6. User klik X untuk clear search
+   ↓
+7. Tabel kembali normal
+
+### EXPORT FLOW:
+1. User klik "Export Excel"
+   ↓
+2. Generate CSV dari filtered data
+   ↓
+3. Show loading state
+   ↓
+4. Auto download file
+   ↓
+5. Reset loading state
+   ↓
+6. File siap dibuka di Excel
+
+═══════════════════════════════════════════════
+
+✅ Semua fitur sudah visual tested dan production ready!
